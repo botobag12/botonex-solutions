@@ -1,5 +1,5 @@
 import {websitePackages,seoPlans} from "../../lib/data";
-export const metadata={title:"Pricing",description:"Botonex Solutions website packages from $499 and existing-site SEO from $299 for one month, $749 for three months, $2,499 for one year. Scope-dependent, no ranking or AdSense guarantees.",alternates:{canonical:"/pricing"}};
+export const metadata={title:"Pricing",description:"Botonex Solutions website packages from $249 and existing-site SEO from $149 for one month, $375 for three months, $1,249 for one year. Scope-dependent, no ranking or AdSense guarantees.",alternates:{canonical:"/pricing"}};
 export default function P(){return <>
 <div className="pagehead"><h1>Pricing</h1><p>Clear starting-from prices in USD. Every project is scoped in writing before work starts, from first discussion to design, deployment, AdSense policy readiness, content publishing and monetisation preparation.</p></div>
 <section><div className="kicker">New websites & platforms</div><h2>Build packages</h2>

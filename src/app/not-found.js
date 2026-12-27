@@ -1,0 +1,1 @@
+export default function N(){return <section><h1>Page not found</h1><p className="sub">The page you requested does not exist.</p><a className="btn" href="/">Return home</a></section>}

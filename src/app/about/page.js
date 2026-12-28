@@ -4,7 +4,7 @@ export default function P(){return <><div className="pagehead"><div className="e
 <p>Rahat leads product direction and engineering across TrackAllInOne, TechBoto Smart Home and NAS, The Menu Atlas and Al Qayim Trust, and leads GoBoto, a final year project at The Superior University, Lahore.</p>
 <p>His standard is simple: official-source accuracy, deterministic tools, AdSense-ready indexability, efficient low-cost architecture from day one, and a visible finished product that works for every role.</p>
 <h3>Core stack</h3><p>Next.js, React, TypeScript, JavaScript, Node.js, Python, Supabase, PostgreSQL, MongoDB, Sanity, Cloudflare Workers, Vercel, technical SEO and Search Console analysis.</p>
-<h3>CV</h3><p>Rahat's CV will be available here as a downloadable PDF. Until it is added, project proof is listed on the projects page and code is public on GitHub.</p>
-<div className="actions"><a className="btn ghost" href="https://github.com/botobag12" target="_blank" rel="noreferrer">GitHub profile</a><a className="btn" href="/projects">See live proof</a></div></div>
+<h3>CV</h3><p>Rahat's CV will be available here as a downloadable PDF. Until it is added, completed projects are listed on the projects page and code is public on GitHub.</p>
+<div className="actions"><a className="btn ghost" href="https://github.com/botobag12" target="_blank" rel="noreferrer">GitHub profile</a><a className="btn" href="/projects">See live projects</a></div></div>
 <div><div className="portrait photo-slot"><div className="initials">RH</div><h3>Rahat Hussain</h3><p>Founder, Botonex Solutions<br/>Software Engineer</p><span className="tag teal">Founder photo coming soon</span></div>
 <div className="video-frame small" role="img" aria-label="Founder introduction video coming soon"><div className="play">▶</div><h3>45-second introduction</h3><p>Video in production.</p></div></div></div></section></>}

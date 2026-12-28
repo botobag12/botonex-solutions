@@ -1,0 +1,21 @@
+// Blog architecture scales to 100+ articles: add an object here and it is
+// statically generated, listed, searchable and added to the sitemap.
+export const blogCategories=["Next.js","Vercel","Cloudflare","Cost Engineering","Technical SEO"];
+export const posts=[
+{slug:"nextjs-websites-engineered-to-rank",title:"Next.js websites engineered to rank, not just to load",category:"Next.js",date:"2026-12-28",read:"5 min read",excerpt:"Why we build client platforms on Next.js with static-first pages, canonical discipline and indexability gates from day one.",body:[
+["Static first, dynamic only where it earns its place","Most business and content pages do not change per visitor. We pre-render them, serve them from the edge, and reserve dynamic rendering for search, accounts and tools. Visitors and crawlers get complete HTML immediately, and hosting cost stays close to flat as traffic grows."],
+["Indexability is an architecture decision","Thin, parameterised and incomplete pages are kept out of the index and sitemap by design. Canonicals, real 404s and one clear URL per topic prevent the duplicate-page bloat that quietly destroys crawl budget on directory and catalogue sites."],
+["Proof, not promises","Our own platforms run this way: courier guides, product compatibility catalogues and menu-price pages with structured data, internal linking and measured Search Console results. The same foundation is what we build for clients, at competitive starting prices."]]},
+{slug:"vercel-hosting-cost-control",title:"Keeping a Vercel bill under control as traffic grows",category:"Vercel",date:"2026-12-28",read:"4 min read",excerpt:"Builds, ISR writes and function invocations are where Vercel bills grow. Here is how we budget each one before launch.",body:[
+["Know which line item you are paying for","On content platforms the bill is rarely raw traffic. It is build minutes, ISR regeneration writes, image optimisation and function invocations from bots. We measure each separately so optimisation targets the real cost driver."],
+["Calculate once, cache once, reuse many times","Public tools and listing pages should compute once and serve many visitors from cache. Regeneration is triggered by genuine content change, not by every crawler that passes."],
+["Deploy discipline","Batch changes, one production deploy at a time, and verify live routes after each release. Fewer, verified deploys cost less and break less."]]},
+{slug:"cloudflare-workers-static-first",title:"Cloudflare Workers and the static-first catalogue",category:"Cloudflare",date:"2026-12-28",read:"5 min read",excerpt:"A large product catalogue does not need a database write per page view. Static assets plus narrow dynamic routes keep quotas near zero.",body:[
+["The quota trap","Response-store caching on Workers can turn every cold page into metadata writes. A catalogue of thousands of pages, crawled from many datacentres, can exhaust a free-tier daily write quota without a single real customer."],
+["The static-first answer","Pre-generate stable public pages as static assets, version them for atomic updates and rollback, and let only search, accounts and APIs run dynamically. Stable pages then cost effectively nothing to serve."],
+["Freshness without rebuilds","One product update regenerates one page into a new version. The rest of the catalogue is untouched, and the previous version remains available for instant rollback."]]},
+{slug:"cost-engineering-from-day-one",title:"Cost engineering from day one: our non-negotiable standard",category:"Cost Engineering",date:"2026-12-28",read:"4 min read",excerpt:"Efficient, low-cost architecture is designed before launch, because revamping a live platform later is risky and expensive.",body:[
+["Map every trigger","Visitor, crawler, publish, webhook, cron and API calls each create requests. We count external requests per trigger before coding, and reject designs where cost grows faster than useful traffic."],
+["Batch, cache, precompute","No fan-out where each internal unit fires an external request without useful output. Public pages are served by the hosting edge, not by the source tools behind them."],
+["Measured, not claimed","Savings are proven with analytics over days: requests, writes, errors and bill. A paid plan should never hide inefficient engineering."]]},
+];
